@@ -33,7 +33,7 @@
 <br clear="all">
 <br>
 <p align="center">
-<img src="./imgs/vcr1.png" width="420" height="330" alt="VCR-SKILL Preview">
+<img src="./imgs/vcr.gif" width="420" height="330" alt="VCR-SKILL Preview">
 </p>
 </td>
 </tr>
@@ -47,7 +47,7 @@
 <br clear="all">
 <br>
 <p align="center">
-<video src="./imgs/vibenotes.mp4" width="420" height="250" controls></video>
+<img src="./imgs/vibenotes.gif" width="420" height="250" alt="VibeNotes Preview">
 </p>
 </td>
 <td width="50%" valign="top">
