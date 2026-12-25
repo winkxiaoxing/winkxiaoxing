@@ -1,45 +1,70 @@
-# hey, I'm wink.
-
-比起从零写一篇小说，我可能更擅长先做个写小说的软件。
-
-<p>
-  <strong><a href="https://github.com/winkxiaoxing/WinkNovel">WinkNovel</a></strong>　写到几十章，最怕忘了前面埋的伏笔。我把大纲、人物线索和正文搬到一张桌上，写作流程也能自己画。<br>
-  <a href="https://raw.githubusercontent.com/winkxiaoxing/WinkNovel/main/imgs/chapter-workbench.png"><img src="https://raw.githubusercontent.com/winkxiaoxing/WinkNovel/main/imgs/chapter-workbench.png" height="70" alt="WinkNovel · 章节工作台"></a>
-  &nbsp;
-  <a href="https://raw.githubusercontent.com/winkxiaoxing/WinkNovel/main/imgs/workflow-templates.png"><img src="https://raw.githubusercontent.com/winkxiaoxing/WinkNovel/main/imgs/workflow-templates.png" height="70" alt="WinkNovel · 章节工作流画布"></a>
+<p align="center">
+  <img src="./pixel/wink.svg" width="100%" alt="wink.xx">
 </p>
 
-<p>
-  <strong><a href="https://github.com/winkxiaoxing/vibenotes">vibenotes</a></strong>　笔记写完还得变成讲稿、PDF 或网页。我想让它们从同一份文档出发，Agent 也能进来搭把手。<br>
-  <a href="https://github.com/winkxiaoxing/winkxiaoxing/blob/main/vibenotes-workbench.png"><img src="https://raw.githubusercontent.com/winkxiaoxing/winkxiaoxing/main/vibenotes-workbench.png" height="70" alt="vibenotes · 文档编辑与排版预览"></a>
-  &nbsp;
-  <a href="https://github.com/winkxiaoxing/vibenotes"><img src="./vibenotes-mark.svg" height="70" alt="vibenotes · 折叠 N 标志"></a>
+<p align="center">
+  <strong>网文、AI、具身智能、人型机器人、视频制作、特效</strong><br>
+  <strong>Things I make, things I use.</strong><br>
+  <strong>Vibe My Tools.</strong>
 </p>
 
-<p>
-  <strong><a href="https://github.com/winkxiaoxing/Wink-Pet">Wink-Pet</a></strong>　这个是做来玩的。小家伙会自己在桌面上溜达，点它有反应，看腻了还能给它换身衣服。<br>
-  <a href="https://raw.githubusercontent.com/winkxiaoxing/Wink-Pet/main/docs/screenshots/screenshots1.png"><img src="https://raw.githubusercontent.com/winkxiaoxing/Wink-Pet/main/docs/screenshots/screenshots1.png" height="70" alt="Wink-Pet · 多宠管理"></a>
-  &nbsp;
-  <a href="https://raw.githubusercontent.com/winkxiaoxing/Wink-Pet/main/docs/screenshots/screenshots2.png"><img src="https://raw.githubusercontent.com/winkxiaoxing/Wink-Pet/main/docs/screenshots/screenshots2.png" height="70" alt="Wink-Pet · 自定义形象"></a>
-</p>
+---
 
-<p>
-  <strong><a href="https://github.com/winkxiaoxing/VCR-SKILL">VCR-SKILL</a></strong>　脑子里有画面，写下来却只剩一句「镜头要有冲击力」。我做了个能试播的动效手册，看看镜头怎么动、在哪一拍切。<br>
-  <a href="https://raw.githubusercontent.com/winkxiaoxing/VCR-SKILL/main/vcr-beat-motion.png"><img src="https://raw.githubusercontent.com/winkxiaoxing/VCR-SKILL/main/vcr-beat-motion.png" height="70" alt="VCR-SKILL · 节拍律动"></a>
-  &nbsp;
-  <a href="https://raw.githubusercontent.com/winkxiaoxing/VCR-SKILL/main/vcr-match-cut.png"><img src="https://raw.githubusercontent.com/winkxiaoxing/VCR-SKILL/main/vcr-match-cut.png" height="70" alt="VCR-SKILL · 匹配转场"></a>
-</p>
-
-<details>
-<summary>🐾 桌宠留了张便签</summary>
-
-> 巡逻完毕。大纲还在，笔记还在。至于你刚开的第 17 个标签页，我就当没看见。
-
-</details>
-
-<details>
-<summary>贡献统计与常用语言</summary>
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/winkxiaoxing/WinkNovel"><img align="left" src="./pixel/novel.svg" width="72" height="72" alt="WinkNovel"></a>
+<strong><a href="https://github.com/winkxiaoxing/WinkNovel">WinkNovel</a></strong><br>
+<strong>AI 辅助长篇网文创作工作台</strong><br>
+<sub>从世界观构建、人物设定到剧情推演与章节创作，结合长篇记忆系统和自定义工作流，让 AI 参与小说创作的全过程。</sub>
+<br clear="all">
 <br>
-<img src="./profile-stats.svg" width="245" alt="公开贡献统计快照">
-<img src="https://raw.githubusercontent.com/winkxiaoxing/winkxiaoxing/main/profile-languages.svg" width="245" alt="公开源代码仓库的语言用量快照">
-</details>
+<p align="center">
+<img src="./imgs/winknovel2.png" width="420" height="330" alt="WinkNovel Preview">
+</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/winkxiaoxing/VCR-SKILL"><img align="left" src="./pixel/motion.svg" width="72" height="72" alt="VCR-SKILL"></a>
+<strong><a href="https://github.com/winkxiaoxing/VCR-SKILL">VCR-SKILL</a></strong><br>
+<strong>视频创意推理专家</strong><br>
+<sub>从创意构思、视觉风格到、镜头动效，让 Agent 沿着工作流逐步推演。内置丰富视觉参考与动效案例，将抽象的创意转化为完整视频生成提示词。</sub>
+<br clear="all">
+<br>
+<p align="center">
+<img src="./imgs/vcr1.png" width="420" height="330" alt="VCR-SKILL Preview">
+</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/winkxiaoxing/vibenotes"><img align="left" src="./pixel/notes.svg" width="72" height="72" alt="vibenotes"></a>
+<strong><a href="https://github.com/winkxiaoxing/vibenotes">vibenotes</a></strong><br>
+<strong>文档排版</strong><br>
+<sub>文档格式太难看，人工写太费劲，Agent 直接一键总结成稿PPTX、PDF 或HTML。大量专业模板、涵盖学术、艺术、工作日常总结等不同场景</sub>
+<br clear="all">
+<br>
+<p align="center">
+<video src="./imgs/vibenotes.mp4" width="420" height="250" controls></video>
+</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/winkxiaoxing/Wink-Pet"><img align="left" src="./pixel/pet.svg" width="72" height="72" alt="Wink-Pet"></a>
+<strong><a href="https://github.com/winkxiaoxing/Wink-Pet">Wink-Pet</a></strong><br>
+<strong>桌面宠物</strong><br>
+<sub>屋顶上的猫跑到了桌面。戳戳它，给它换身衣服。提供大量 AI 宠物模板，从猫咪、狗狗到初音未来、五条悟，让喜欢的角色陪伴你的桌面。</sub>
+<br clear="all">
+<br>
+<p align="center">
+<img src="./imgs/winkpet1.png" width="420" height="250" alt="Wink-Pet Preview">
+</p>
+</td>
+</tr>
+</table>
+
+---
+
+<strong>✍️ · 🧠 · 🦾 · 🤖 · 🎬 · ✨</strong>
+<p align="center">
+  <img src="./imgs/profile-snake.svg" width="100%" alt="沿着 GitHub 贡献日历移动的贪吃蛇">
+  <br>
+</p>
