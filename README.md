@@ -1,35 +1,23 @@
-<p align="center">
-  <img src="./profile-banner.jpg" alt="月光和台灯下的创作桌，上面摆着笔记本、文档、分镜稿和一只白色桌宠" width="100%">
-</p>
+# hey, I'm wink.
 
-<h1 align="center">你好，我是 wink-xiaoxing</h1>
+写代码，也做一些自己想用的东西。
 
-<p align="center">我在做面向小说写作、知识出版和视频创作的工具，也做可以陪你工作的桌面宠物。</p>
-
-<p align="center">
-  <a href="https://github.com/winkxiaoxing/WinkNovel"><strong>了解 WinkNovel</strong></a>
-  ·
-  <a href="https://github.com/winkxiaoxing?tab=repositories">浏览全部项目</a>
-</p>
-
-## 主要项目
-
-### [WinkNovel](https://github.com/winkxiaoxing/WinkNovel)
-
-面向中文长篇小说的本地创作工作台。可以按卷、按章整理大纲和正文，维护人物、世界设定和伏笔，也可以在画布上编排规划、写作与审查流程。AI 功能支持自定义 OpenAI 兼容接口。
-
-[安装与使用](https://github.com/winkxiaoxing/WinkNovel#从源码运行) · [问题反馈](https://github.com/winkxiaoxing/WinkNovel/issues)
+比起从零开始写一篇小说，我可能更擅长先做一个[写小说的软件](https://github.com/winkxiaoxing/WinkNovel)。
 
 <details>
-  <summary>预览小说工作台</summary>
-  <br>
-  <img src="https://raw.githubusercontent.com/winkxiaoxing/WinkNovel/main/imgs/chapter-workbench.png" alt="使用演示数据的 WinkNovel 小说创作工作台" width="780">
+<summary>翻翻作品截图</summary>
+<br>
+<a href="https://github.com/winkxiaoxing/WinkNovel"><img src="https://raw.githubusercontent.com/winkxiaoxing/WinkNovel/main/imgs/workflow-templates.png" width="410" alt="WinkNovel 章节工作流画布"></a>
+<a href="https://github.com/winkxiaoxing/VCR-SKILL"><img src="./vcr-preview.png" width="340" alt="VCR-SKILL 动效手册里的三键合击示例"></a>
+<br>
+<a href="https://github.com/winkxiaoxing/vibenotes"><img src="./vibenotes-mark.svg" width="100" alt="VibeNotes 的折叠 N 标志"></a>
 </details>
 
-## 其他项目
-
-| 项目 | 能做什么 |
-| --- | --- |
-| **[vibenotes](https://github.com/winkxiaoxing/vibenotes)** | 面向 Agent 的知识创作与出版平台，支持交互式文档和多格式渲染。 |
-| **[Wink-Pet](https://github.com/winkxiaoxing/Wink-Pet)** | 可以常驻桌面、走动和互动的桌宠，支持自定义形象。 |
-| **[VCR-SKILL](https://github.com/winkxiaoxing/VCR-SKILL)** | 从想法或参考片出发，设计镜头、动作和节奏，并整理成可直接使用的视频提示词。 |
+<details>
+<summary>贡献统计 · 常用语言 · 贪吃蛇</summary>
+<br>
+<img src="./profile-stats.svg" width="310" alt="过去一年在公开主页上可见的贡献统计">
+<img src="./profile-languages.svg" width="310" alt="本人公开源代码仓库的语言用量">
+<br>
+<img src="./profile-snake.svg" width="760" alt="在 GitHub 贡献日历格子上移动的贪吃蛇">
+</details>
