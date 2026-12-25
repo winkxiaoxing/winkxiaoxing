@@ -75,7 +75,7 @@
 
 ---
 
-<strong>✍️ · 🧠 · 🦾 · 🤖 · 🎬 · ✨</strong>
+<strong>🐍 · ✍️ · 🧠 · 🦾 · 🤖 · 🎬 · ✨</strong>
 <p align="center">
   <img src="./imgs/profile-snake.svg" width="100%" alt="沿着 GitHub 贡献日历移动的贪吃蛇">
   <br>
