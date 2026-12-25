@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="168" viewBox="0 0 50 42" shape-rendering="crispEdges" role="img" aria-label="vibenotes · 笔记与铅笔">
+<path fill="#a397c1" d="M7 36h30v1h-2v1H9v-1H7z"/>
+<g transform="translate(6 4) scale(1)" >
+<path fill="#1c1c39" d="M1 2h20v1h2v2h2v2h2v24h-1v1H1v-1H0V3h1z"/>
+<path fill="#298994" d="M2 4h18v5h5v21H2z"/>
+<path fill="#52caba" d="M2 4h18v5h5v19H2z"/>
+<path fill="#1c1c39" d="M4 0h17v1h2v2h2v2h2v2h2v21h-1v1H4z"/>
+<path fill="#9cd9cf" d="M5 1h15v8h8v19H5z"/>
+<path fill="#e6ffeb" d="M6 2h15v6h6v18H6z"/>
+<path fill="#59b7aa" d="M21 2h1v2h2v2h2v2h-5zM9 7h8v2H9zM9 12h13v1H9zM9 16h11v1H9zM9 20h7v1H9z"/>
+<g transform="translate(16 8) scale(1)" >
+<path fill="#1c1c39" d="M14 0h3v1h-3zM13 1h1v1h-1zM17 1h1v1h-1zM12 2h1v1h-1zM18 2h1v1h-1zM11 3h2v1h-2zM18 3h1v1h-1zM10 4h1v1h-1zM12 4h2v1h-2zM17 4h1v1h-1zM9 5h1v1h-1zM13 5h4v1h-4zM8 6h1v1h-1zM14 6h2v1h-2zM7 7h1v1h-1zM14 7h1v1h-1zM6 8h1v1h-1zM13 8h1v1h-1zM5 9h1v1h-1zM12 9h1v1h-1zM4 10h1v1h-1zM11 10h1v1h-1zM3 11h1v1h-1zM10 11h1v1h-1zM2 12h1v1h-1zM9 12h1v1h-1zM2 13h1v1h-1zM8 13h1v1h-1zM1 14h1v1h-1zM7 14h1v1h-1zM1 15h2v1h-2zM6 15h1v1h-1zM1 16h5v1h-5zM0 17h3v1h-3z"/>
+<path fill="#fe7773" d="M14 1h3v1h-3zM14 2h4v1h-4zM14 3h4v1h-4zM16 4h1v1h-1z"/>
+<path fill="#fff5d6" d="M13 2h1v1h-1zM13 3h1v1h-1zM14 4h2v1h-2zM17 5h1v1h-1z"/>
+<path fill="#ffce59" d="M11 4h1v1h-1zM10 5h3v1h-3zM9 6h4v1h-4zM8 7h5v1h-5zM7 8h5v1h-5zM6 9h5v1h-5zM5 10h5v1h-5zM4 11h5v1h-5zM3 12h5v1h-5zM4 13h3v1h-3z"/>
+<path fill="#ef8b45" d="M13 6h1v1h-1zM13 7h1v1h-1zM12 8h1v1h-1zM11 9h1v1h-1zM10 10h1v1h-1zM9 11h1v1h-1zM8 12h1v1h-1zM7 13h1v1h-1zM5 14h2v1h-2z"/>
+<path fill="#ffe6ac" d="M3 13h1v1h-1zM2 14h3v1h-3zM3 15h3v1h-3z"/>
+</g>
+</g>
+</svg>
